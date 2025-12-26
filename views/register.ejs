@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Kayıt Ol</title>
+</head>
+
+<body class="bg-slate-950 text-slate-50 min-h-screen flex items-center justify-center">
+  <div class="max-w-md w-full mx-auto bg-slate-900/80 border border-slate-700 rounded-3xl shadow-2xl p-8">
+    <h1 class="text-3xl font-bold mb-4 text-slate-50">Kayıt Ol</h1>
+    <p class="text-sm text-slate-400 mb-4">
+      Sadece <span class="font-semibold text-emerald-400">@ogr.mehmetakif.edu.tr</span> adresleri kabul edilir.
+    </p>
+
+    <form action="/register" method="POST" class="space-y-4">
+      <div>
+        <label class="block text-sm font-medium mb-1">Ad Soyad</label>
+        <input
+          type="text"
+          name="name"
+          required
+          class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-600 text-slate-50
+                 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+        >
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1">Üniversite Email</label>
+        <input
+          type="email"
+          name="email"
+          required
+          class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-600 text-slate-50
+                 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+        >
+      </div>
+
+      <div>
+        <label class="block text-sm font-medium mb-1">Şifre</label>
+        <input
+          type="password"
+          name="password"
+          required
+          class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-600 text-slate-50
+                 focus:outline-none focus:ring-2 focus:ring-emerald-500"
+        >
+      </div>
+
+      <button
+        type="submit"
+        class="w-full mt-2 bg-emerald-500 hover:bg-emerald-600 text-white font-semibold py-2.5
+               rounded-xl transition"
+      >
+        Kayıt Ol
+      </button>
+    </form>
+
+    <p class="mt-4 text-sm text-slate-400">
+      Zaten hesabın var mı?
+      <a href="/login" class="text-indigo-400 hover:underline">Giriş yap</a>
+    </p>
+  </div>
+</body>
+</html>
